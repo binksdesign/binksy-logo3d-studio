@@ -77,15 +77,18 @@ footer{text-align:center;color:var(--text-2);font-size:13px;padding:0 0 40px}
       <li><code>logo3d_describe</code><span>Décrit l’app et la liste des outils (<code class="i">describe()</code>).</span></li>
       <li><code>logo3d_etat</code><span>Résumé de l’état : logo, look, forme, matière, lumière, fond, animation, cadre (<code class="i">getState()</code>).</span></li>
       <li><code>logo3d_importer</code><span>Importe un SVG (le logo 3D), une image PNG/JPEG/WebP posée sur le logo, ou un projet <code class="i">.logo3d.json</code> (<code class="i">importer()</code>).</span></li>
+      <li><code>logo3d_image_en_3d</code><span>Détoure une image PNG, JPEG ou WebP et en fait le logo 3D (<code class="i">imageEn3D()</code>).</span></li>
       <li><code>logo3d_exporter</code><span>Exporte en PNG, JPEG, MP4, WebM, GIF, séquence PNG, GLB, GLTF, OBJ, STL, USDZ, visionneuse HTML, kit ZIP ou projet ; renvoie les fichiers en base64 (<code class="i">exporter()</code>).</span></li>
-      <li><code>logo3d_lister_options</code><span>Catalogues : looks, matériaux, lumières, fonds, animations, profils, biseaux, cadres, vues (<code class="i">listerOptions()</code>).</span></li>
+      <li><code>logo3d_lister_options</code><span>Catalogues : looks, matériaux, finitions, lumières, fonds, animations, compositions, particules, profils, biseaux, cadres, vues (<code class="i">listerOptions()</code>).</span></li>
       <li><code>logo3d_lister_looks</code><span>Liste les looks prêts à l’emploi, par catégorie (<code class="i">listerLooks()</code>).</span></li>
       <li><code>logo3d_appliquer_look</code><span>Applique un look complet par son id (<code class="i">appliquerLook()</code>).</span></li>
       <li><code>logo3d_forme</code><span>Épaisseur, profil, intensité, biseau, qualité du maillage (<code class="i">setForme()</code>).</span></li>
-      <li><code>logo3d_materiau</code><span>Matière : preset, couleur, métal, rugosité, verre, vernis, lueur (<code class="i">setMateriau()</code>).</span></li>
+      <li><code>logo3d_materiau</code><span>Matière : preset, couleur, métal, rugosité, verre, vernis, lueur, finition (<code class="i">setMateriau()</code>).</span></li>
       <li><code>logo3d_lumiere</code><span>Lumière : preset, exposition, rotation, ombre, tonalité (<code class="i">setLumiere()</code>).</span></li>
       <li><code>logo3d_fond</code><span>Fond : preset, transparent, couleur ou dégradé, sol, reflet (<code class="i">setFond()</code>).</span></li>
       <li><code>logo3d_animation</code><span>Animation de la boucle, durée, intensité, courbe, lecture (<code class="i">setAnimation()</code>).</span></li>
+      <li><code>logo3d_composition</code><span>Plusieurs exemplaires du logo : couronne, hélice, sphère, mur, défilé (<code class="i">setComposition()</code>).</span></li>
+      <li><code>logo3d_particules</code><span>Particules autour du logo : braises, neige, confettis, étoiles (<code class="i">setParticules()</code>).</span></li>
       <li><code>logo3d_cadre</code><span>Cadre (libre, 1:1, 16:9, 9:16, 4:5) et vue de caméra (<code class="i">setCadre()</code>).</span></li>
       <li><code>logo3d_set_param</code><span>Réglage avancé par chemin, ex. <code class="i">post.bloom</code>, <code class="i">mat.cur.iridescence</code> (<code class="i">setParam()</code>).</span></li>
       <li><code>logo3d_annuler</code><span>Annule la dernière modification, comme le bouton de l’app (<code class="i">annuler()</code>).</span></li>
